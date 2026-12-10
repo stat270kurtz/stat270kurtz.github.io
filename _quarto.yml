@@ -7,10 +7,10 @@ project:
 
 website:
   page-navigation: true
-  title: "Stat 220"
-  description: "Homepage for Stat 220 - Intro to Data Science at Carleton College, Spring 2026."
+  title: "Stat 270"
+  description: "Homepage for Stat 270 - Statistical Learning at Carleton College, Winter 2027."
 
-  repo-url: https://github.com/stat220kurtz/stat220kurtz.github.io
+  repo-url: https://github.com/stat270kurtz/stat270kurtz.github.io
 
   sidebar:
     background: "#FFD24F" # Maize (Pantone 120)
@@ -18,9 +18,6 @@ website:
     pinned: true
     align: center
     tools:
-      - icon: github
-        href: https://github.com/stat220kurtz
-        text: "GitHub organization"
       - icon: person-fill
         href: https://moodle.carleton.edu/course/view.php?id=48307
         text: "Moodle"

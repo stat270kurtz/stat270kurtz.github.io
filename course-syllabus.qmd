@@ -1,24 +1,23 @@
 ---
-title: "Stat220: Introduction to Data Science"
-subtitle: "Spring 2026"
+title: "STAT 270: Statistical Learning"
+subtitle: "Winter 2027"
 execute:
   freeze: true
 typst-logo:
   path: "logo.png"
 format: 
   html: default
-  syllabus-typst: default
+#  syllabus-typst: default
 ---
 
 # Important Info
 
--   **Meetings:** MWF 4a, MW 12:30 - 1:40, F 1:10-2:10, CMC 102
+-   **Meetings:** MWF 5a, MW 1:50 - 3:00, F 2:20 - 3:20, CMC 306
 -   **Professor:** Emily Kurtz, ekurtz\@carleton.edu, CMC 225
--   **Office Hours:** M 2-3, T 10:30 - 11:30 (by appointment only), W 11:30-12:30, F 12-1, CMC 225
--   **Texts**
-  - [*R for Data Science* (2nd Ed)](https://r4ds.hadley.nz/) by Wickham, Çetinkaya-Rundel, Grolemund
-  - [*Modern Data Science with R*](https://mdsr-book.github.io/mdsr3e/) by Baumer, Kaplan, Horton 
-  - [*Fundamentals of Data Visualization*](https://clauswilke.com/dataviz/) by Wilke
+-   **Office Hours:** M 12:30 - 1:30, T 10:30 - 11:30 ([by appointment only](https://calendar.app.google/shtNBaYRVC6fKYgU6)), W 10-11, F 10-11, CMC 225
+-   **Texts and Resources**
+  - [An Introduction to Statistical Learning with Applications in R (2nd Ed)](https://www.statlearning.com), by James, Witten, Hastie, Tibshirani
+  - [Statistical Learning with R YouTube Series](https://www.youtube.com/watch?v=LvySJGj-88U&list=PLoROMvodv4rOzrYsAxzQyHb8n_RWNuS1e), hosted by Hastie and Tibshirani
 -   **Software**
   - [Maize RStudio Server](maize.mathcs.carleton.edu)
   - [R (optional), free](r-project.org)
@@ -29,18 +28,19 @@ format:
 
 # Course Description
 
-Stat 220 will cover the computational side of statistics that is not typically taught in an intro or methodology focused course like regression modeling. Most of the data you encounter in introductory stats course are contained in small, tidy .csv files with rows denoting your cases and columns containing your variables. Most of the messiness to these data may have been some missing values (NAs). In this course, we'll learn how to extract information from data in its "natural" state, which is often unstructured, messy and complex. To do this, we will learn methods for manipulating and merging data in standard and non-standard formats, data with date, time, or geolocation variables, text processing and regular expressions, and scraping the web for data. To effectively communicate the information contained in these data, we will cover advanced data visualization methods, including methods for creating interactive graphics. We will primarily use the statistical software R in this course, and cover best practices for reproducible analyses and sharing code.
+Statistical learning - the use of statistical methods to extract patterns, make predictions, and support decision-making from data - centers on the discovery of structural patterns and making predictions using complex data sets. It is applied across virtually every field, from medicine and climate science to business logistics and engineering. This course explores supervised and unsupervised statistical learning methods, and the ethical considerations of their use. We will cover regression, classification, model selection, cross validation, tree-based methods, dimension reduction, and clustering. We will implement these concepts using the R language.
 
 # Course Objectives
 
-After completing this course, you should be able to demonstrate your competency in each of the following areas:
+After completing this course, you should be able to:
 
--   **Develop** research questions that can be answered by data
--   **Acquire** data by importing different file types into R, accessing data through API's, and scraping data from the web
--   **Wrangle** common types of data into the form that is needed for analysis
--   **Visualize** data to provide insight and uncover relationships and patterns
--   **Communicate** your findings in written or oral format
--   **Document** your code and **collaborate** across coding projects
+-   **Formulate** research questions that align with supervised or unsupervised learning tasks
+-   **Select** an appropriate model for the research question
+-   **Describe** how a selected model/algorithm works in the background, not simply how it is coded
+-   **Assess** and **update** a selected model for both fit and performance
+-   **Implement** models and algorithms in R
+-   **Identify** and **discuss** ethical issues associated with applications of statistical learning in a variety of settings
+-   **Communicate** the results of you rmodels to both technical and non-technical audiences
 
 # Course Components
 
@@ -52,9 +52,27 @@ There will be three course meetings per week (Mondays, Wednesdays, and Fridays).
 
 Homework will be distributed via GitHub. You will submit homework assignments via Gradescope. You will use `quarto` for all assignments and submit all necessary work for each assignment on GitHub.
 
-## Portfolio Projects
+## Statistical Learning in Research
 
-Portfolio project require you to integrate several smaller computational tasks and require clear communication of the proposed solution or findings to a broader audience. You will typically work alone or in pairs.
+This is a relatively low stakes exercise that you will do as pairs or groups of 3. Statistical learning is used widely across disciplines, and you all come in with a wide variety of academic and intellectual interests. Your group will be responsible for presenting an application, used in a peer-reviewed article, of one statistical learning method we learn in this class. Your presentation will take place on the same day we cover the method. Presentations will take approximately 15 minutes, and you will discuss the details of the method, the main findings, and why the method was appropriate in answering the research question(s). You are expected to choose an article and send it to me two class meetings in advance (e.g. if you are presenting on Wednesday of Week 4, you need to send me the article on Friday of Week 3 at the latest). I reserve the right to reject the article you choose, though I only expect to do so if it is 1) not from a peer-reviewed journal or 2) does not, in fact, use the method you were assigned. If I reject your article, you need to send me a new one ASAP.
+
+You may choose one of the following days/topics to present:
+
+Day 06: KNN Regression
+Day 09: Multinomal Regression
+Day 11: LDA
+Day 12: QDA *or* Naive Bayes
+Day 13: KNN Classifier
+Day 17: Classification Trees
+Day 18: Regression Trees
+Day 20: Random Forest
+Day 22: PCA
+Day 24: K Means Clustering
+Day 25: Hierarchical Clustering
+
+*If you choose to present on Day 9, you cannot present on logistic regression and must find an article on multinomial regression specifically. In addition, we will not have two presentations on Day 12; if a group presents that day, it will be on either QDA or Naive Bayes, not both.*
+
+## Exam(s)
 
 ## Final Project
 
@@ -66,75 +84,80 @@ Assignments and slides will be shared publicly on our course website. Grades wil
 
 # Grading Policies
 
-Grades are an imperfect measure of learning, especially when we are all coming to class with different backgrounds and experience levels. This course is designed to reward you for consistently participating, staying on top of the course material, and trying your hardest. The grading scheme in this class is designed to reflect how we learn "in the real world": by making mistakes, receiving feedback, and making changes.
-
 ## How each assignment is graded
 
 Each assignment will include a short rubric with the specifications of how I will evaluate your work. In general, these are the "marks" that you can receive on each course component:
 
-+--------------------+--------------------------------------------------------------+-----------------------------------------+
-|                    | How it's evaluated                                           | How it's recorded                       |
-+====================+==============================================================+=========================================+
-| Homework Problems  | Completeness, Correctness, and Effort                        | Successful or Not Successful            |
-+--------------------+--------------------------------------------------------------+-----------------------------------------+
-| Portfolio Projects | Completeness, effort, correctness, and communication quality | Excellent, Successful, or Revision      |
-+--------------------+--------------------------------------------------------------+-----------------------------------------+
-| Final Project      | Completeness, effort, correctness, and communication quality | Excellent, Succesful, or Not Successful |
-+--------------------+--------------------------------------------------------------+-----------------------------------------+
+|                                  | How it's evaluated                                           | How it's recorded                    |
+|----------------------------------|--------------------------------------------------------------|--------------------------------------|
+| Homework Assignments             | Completeness, correctness, and effort                        | Check Plus, Check, Check Minus, Zero |
+| Statistical Learning in Research | Completeness, correctness, effort, and communication quality | Check Plus, Check, Check Minus       |
+| Exams                            | Completeness and correctness                                 | A precise score                      |
+| Final Project                    | Completeness, effort, correctness, and communication quality | Check Plus, Check, Zero              |
 
 ## Earning a course grade
 
 Your course grade is assigned using the table below. Each row indicates the minimum percentage of "Successful" results needed to satisfy the requirement of that grade. To earn a grade, complete *all* requirements listed in the row for that grade.
 
-+------------+-------------------+------------------------------+---------------+
-|            | Homework Problems | Portfolio Projects (4 total) | Final Project |
-+============+===================+==============================+===============+
-| A          | 85%               | 2 Excellent, 2 Successful    | Excellent     |
-+------------+-------------------+------------------------------+---------------+
-| B          | 75%               | 4 Successful                 | Successful    |
-+------------+-------------------+------------------------------+---------------+
-| C          | 65%               | 3 Successful                 | Successful    |
-+------------+-------------------+------------------------------+---------------+
-| D          | 50%               | 2 Successful                 | Successful    |
-+------------+-------------------+------------------------------+---------------+
+|   | Homeworks                        | Statistical Learning in Research | Final Project | Exams |
+|---|----------------------------------|----------------------------------|---------------|-------|
+| A | 6 Check Pluses, 2 Checks         | Check Plus                       | Check Plus    | 90%   |
+| B | 5 Check Pluses, 3 Checks         | Check                            | Check         | 80%   |
+| C | 3 Check Pluses, 4 Checks, 1 Zero | Check                            | Check         | 70%   |
+| D | 6 Checks, 2 Zeros                | Check Minus                      | Check         | 50%   |
 
 ## Plus/minus grades
 
 "Plus" and "minus" grades will be given if you complete all the requirements for a base letter grade **and** make sufficient progress toward the next grade. Below is an overview:
 
 -   If "B" base grade:
-    -   *and* A in one bin: "B+"
-    -   *and* A in two bins: "A-"
+    -   *and* A in two bins: "B+"
+    -   *and* A in three bins: "A-"
 -   If "C" base grade:
-    -   *and* at least B in one bin: "C+"
-    -   *and* at least B in two bins: "B-"
+    -   *and* at least B in two bins: "C+"
+    -   *and* at least B in three bins: "B-"
 -   If "D" base grade:
-    -   *and* at least C in one bins: "D+"
-    -   *and* at least C in two bins: "C-"
+    -   *and* at least C in two bins: "D+"
+    -   *and* at least C in three bins: "C-"
 -   If "F" base grade:
-    -   *and* at least D in two bins: "D-"
+    -   *and* at least D in three bins: "D-"
 
-*Example:* Mira finishes the course with 91% of homework problems successfully completed, 3/4 portfolio projects marked "excellent", and a "Successful" final project. Mira satisfies everything in the "B" row, and meets the "A" threshold for two bins (homework and portfolio projects). Mira earns an A-.
+*Example:* Jennifer receives a check plus on seven homeworks and a check on one homework. She gets a check on her SLiR, a check plus on her final project, and a 87% on her exams. Two bins met the A threshold and two met the B threshold, so she earns a B+.
+
+**Note:** You will receive rubrics for all assignments in the class except for exam questions, and I will make every effort to clearly write exam questions. It should be relatively clear, then, what you need to do to earn the grade you want, though of course that does not mean it will be easy! This clarity comes with the trade off (if you consider it one) that things don't "average" like you may be used to in other classes. You can't, for example, skip the SLiR assignment and have a 100% on your exam score carry your grade. You also can't, for example, make your group mates do all of the work on the final project and expect a good grade. I have, in the past, given zeroes to members of groups who did not participate in group work, and I won't hesitate to do so again in the future if the situation warrants it. You will notice if you fail to earn a check on the final project, you cannot earn higher than a D- in the class. A check should not be terribly difficult to earn, though, as long as you don't check out of the class!
 
 ## Attendance and participation policy
 
-I expect daily attendance and participation. Missing \>5 class meetings or ongoing, consistent issues with being on-task will result in a 1/3 grade deduction.
+I expect daily attendance and participation. Missing \>5 class meetings or ongoing, consistent issues with being on-task will result in a 1/3 grade deduction. If I have to email you because you have been missing class, exams, homework deadlines, etc. and not communicating, this will likely impact your final grade.
 
 ## Important points about this grading system
 
 -   Different categories of coursework do not "average together": you can't make up for less-than-great work on portfolio projects by doing very well on quizzes, for instance. Each course grade requires *consistent quality across all bins* to earn the grade
 -   You do not have to do everything. If you want an "A" in the class, for example, you don't have to do every portfolio assignment perfectly, just do at least two very well and two pretty well.
 
-## Tokens
+## Late work and extensions
 
-You will each get 3 tokens for the term. If using a token for an extension, you must submit the [token request form](https://forms.gle/GrYXUyMtLATkhq8e7) **before** the assignment/project/check-in is due. If using a token for a portfolio project revision, you must submit the form within a week of receiving your grade on the project. You will receive a confirmation email of your token request submission as a receipt that one token has been spent.
+Except in extenuating circumstances, I do not accept late work or grant extensions for assignments. This is what I have found to be best for you (it's especially easy to fall behind in Carleton's short 9.5 week terms), your classmates (I do not have to delay posting solutions), and your graders (they are able to predict their workload week to week).
 
--   Turning in a token provides either (a) a 48-hour extension on a homework assignment, portfolio project, or final project milestone check-in, or (b) a revision on a portfolio project
--   Tokens cannot be used for the final project due-date
--   You can only revise a portfolio project; you cannot revise homeworks, the final project, or final project milestone check-ins.
--   You can revise the same portfolio project multiple times, if needed, but you must spend a token each time.
--   A portfolio project must be completed with a good-faith effort to be eligible for revision. If I deem a submission to be "not assessable" due to a lack of effort, then it cannot be revised
--   All revisions must be submitted by 5:00pm on the last day of class
+However, we rarely grade assignments the exact minute they are due, and as long as work is submitted before the graders post solutions and start grading, it is not really a problem. Thus, you may submit assignments for full credit at any point before the grader starts grading. However, I **cannot guarantee** when graders will start grading. It could be the morning after an assignment is due or three days later. So, it is safest for you to get your assignments in by the time listed on the syllabus, and doing so will guarantee that the assignment is on time, but you are likely to be okay if you get it in a few hours late. You may even be okay if it is a few days late. Late submissions are a risk you take though; if the grader decides to grade sooner than you expected, I will **not** entertain requests for late submissions.
+
+The final project is due at the very end of finals period. As per college policy, I cannot accept late project submissions without special permission from the college.
+
+## Drops/Exam Bonus Points
+
+I want you to have some additional flexibility in homework submissions. Therefore, if you totally bomb a homework, don't fret. I will drop your lowest homework grade. If you do consistently well on homeworks, you can also benefit! Specifically, I'll give you give bonus points on your final exam if you don't need to drop a homework.
+
+Don't stress deciding between these two options. At the end of the term, I will calculate your grade with an assignment dropped and no bonus points and compare that to your grade with no assignment dropped and five bonus points. I'll award you the higher grade.
+
+I hope this encourages you to work consistently on homework assignments but also not panic if you catch a plague.
+
+## Extenuating Cicrumstances
+
+I mentioned that I will consider late assignment submissions (and more, for that matter) in extenuating circumstances. This includes things including, but not limited to, extended illness, other health emergencies, deaths in the family, etc. This does *not* include things like last minute technological issues, concurrent exams in other classes, tournaments, etc. 
+
+If you do unfortunately encounter a situation that would be considered an extenuating circumstance, it is your responsibility to inform me and, ideally, your class dean as soon as possible. Presumably, the situation would be impacting your ability to participate in all of your courses, not just this one, and so your class dean is best equipped to help you with this class and beyond. I will do my best to keep an eye out for you as well, and if I notice a pattern of missingness or subpar work will reach out. If you received a concerned email from me, this is not meant to shame you but instead meant to make sure you are okay! However, I'm imperfect, and it is possible that you could be struggling and I could fail to notice. This is why it is imperative for you to reach out if you need help, even if it's just through an email to your dean and me that says "HELP!" I can't help if you don't communicate with me or wait until Week 10 after a whole term of struggling.
+
+If you are unsure if your situation qualifies as an extenuating circumstance and warrants flexibility, you are welcome to reach out, though I cannot guarantee I will grant you any additional flexibility beyond what is built into the syllabus. I trust you to do your due diligence in judging whether your request is reasonable. 
 
 # Academic Integrity
 
@@ -151,10 +174,6 @@ We all come to class with different backgrounds and experiences, and this divers
 # Resources
 
 **ACCOMMODATIONS:** Carleton College is committed to providing equitable access to learning opportunities for all students. The Office of Accessibility Resources (Henry House, 107 Union Street) is the campus office that collaborates with students who have disabilities to provide and/or arrange reasonable accommodations. If you have, or think you may have, a disability, please contact OAR\@carleton.edu to arrange a confidential discussion regarding equitable access and reasonable accommodations. You are also welcome to contact me privately to discuss your academic needs. However, all disability-related accommodations must be arranged, in advance, through OAR.
-
-**STATS LAB:** The Stats Lab (CMC 304) offers drop-in help R/RStudio help sessions run by friendly and knowledgeable lab assistants on most weekday evenings and some weekend times. Lab assistants may not be familiar with the 220 material, but you are still welcome to drop in and ask basic R questions.
-
-**TUTORS:** If you find you need more support than office hours and the stats lab can provide, the Academic Support Center offers peer tutoring on the basis of referrals, requests, and availability of tutors. You can request tutoring through a form on their website, or discuss your needs with me and I can submit a referral.
 
 **TITLE IX:** Please be aware that all faculty are “responsible employees”, which means that if you tell me about a situation involving sexual harassment, sexual assault, dating violence, domestic violence, or stalking, I must share that information with the Title IX Coordinator. Although I have to make this notification, you will control how your case will be handled, including whether or not you wish to meet with the Title IX coordinator or pursue a formal complaint.
 

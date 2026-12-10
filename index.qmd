@@ -1,5 +1,5 @@
 ---
-title: "Stat 220: Intro to Data Science"
+title: "Stat 270: Statistical Learning"
 execute: 
   freeze: false
 ---
@@ -14,7 +14,7 @@ library(googlesheets4)
 library(gt)
 library(tidyverse)
 gs4_deauth()
-d <- read_sheet("https://docs.google.com/spreadsheets/d/1VQ3bmJ2cQUn9wQOYuk7wBCe6xMPhsRtiQlzj7l-BKiM/edit?usp=sharing")
+d <- read_sheet("https://docs.google.com/spreadsheets/d/1r4kdhDgj4il3h-arShmOaNbGEq_m3sQENay3F9sPelU/edit?usp=sharing")
 
 ```
 
