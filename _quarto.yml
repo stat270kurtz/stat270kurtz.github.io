@@ -51,7 +51,7 @@ website:
           
   page-footer:
     right: "This page is built with ☕️ and [Quarto](https://quarto.org/)."
-    left: "Many thanks to Amanda Luby <br> Design by Mine Çetinkaya-Rundel"
+    left: "Many thanks to Adam Loy and AmandaLuby <br> Design by Mine Çetinkaya-Rundel"
     background: "#FFD24F" # Maize (Pantone 120)
     
 format:

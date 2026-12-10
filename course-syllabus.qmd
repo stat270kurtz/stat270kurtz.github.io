@@ -50,7 +50,7 @@ There will be three course meetings per week (Mondays, Wednesdays, and Fridays).
 
 ## Assignments
 
-Homework will be distributed via GitHub. You will submit homework assignments via Gradescope. You will use `quarto` for all assignments and submit all necessary work for each assignment on GitHub.
+Homework assignments will be posted on Moodle. You will complete assignments as R Markdown or `quarto` documents and render to pdf. See the computing section of this website for additional information if you do not know how to do this. You will submit the rendered pdf to Gradescope and map solutions to problems to make grading easier for your grader.
 
 ## Statistical Learning in Research
 
