@@ -58,17 +58,17 @@ This is a relatively low stakes exercise that you will do as pairs or groups of 
 
 You may choose one of the following days/topics to present:
 
-Day 06: KNN Regression
-Day 09: Multinomal Regression
-Day 11: LDA
-Day 12: QDA *or* Naive Bayes
-Day 13: KNN Classifier
-Day 17: Classification Trees
-Day 18: Regression Trees
-Day 20: Random Forest
-Day 22: PCA
-Day 24: K Means Clustering
-Day 25: Hierarchical Clustering
+- Day 06: KNN Regression
+- Day 09: Multinomal Regression
+- Day 11: LDA
+- Day 12: QDA *or* Naive Bayes
+- Day 13: KNN Classifier
+- Day 17: Classification Trees
+- Day 18: Regression Trees
+- Day 20: Random Forest
+- Day 22: PCA
+- Day 24: K Means Clustering
+- Day 25: Hierarchical Clustering
 
 *If you choose to present on Day 9, you cannot present on logistic regression and must find an article on multinomial regression specifically. In addition, we will not have two presentations on Day 12; if a group presents that day, it will be on either QDA or Naive Bayes, not both.*
 

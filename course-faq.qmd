@@ -2,14 +2,37 @@
 title: "FAQ"
 ---
 
-## Where can I get help? 
+## What if I need to miss a class
 
+If you need to miss a normal class (whether due to prior conflicts or a sudden illness or emergency), feel free to just do so without stress. If you want to shoot me an email or let me know at the start of the semester, that would be great. It is your responsibility to keep up with the material you miss, and I will not extend deadlines for you simply because of a missed class here and there. You may, as always, email me or come to my office hours with questions about missed material though.
+
+If, due to prior commitments, you need to miss class on the day of an exam or final presentations, you must let me know **early in the term** so that we can make alternative plans. If you become sick and must miss one of these days or the day your group is giving your SliR presentation, you need to let me know **as soon as possible**. If weeks go by without communication after the midterm or SLiR is missed, I reserve the right to give you a zero on those assignments. You also cannot earn credit for the work your groupmates do on the SLiR or presentation portion of the final project if you miss those presentations. You will have to either give me a presentation in person or record a presentation, and I reserve the right to decide which format is appropriate for the situation.
+
+## Where can I get help
+
+You will very likely encounter something over the course of this class that is challenging to you. That's good! If everything came easy to you, there'd be little point in taking this class. Challenge leads to growth. There's a reason gym goers don't just lift 5 pound dumbells for years on end, and there's a reason statistics students don't just run `lm()`s in R every time and call it a day.
+
+That said, gym goers don't show up having only lifted a max of 20 pounds in their life and try to lift 100 pounds. They try a bit more weight at a time. If they find it challenging, they push for a bit, and if they can't do it, they stop and ask a trainer for help in reaching their new goals. If any part of this class is a lift you can't push through on your own with just a bit of effort, **seek help quickly**. Don't flounder for long!
+
+### Your classmates
+
+I always hope students find friends in their classes and readily work with them on assignments. As long as you are staying within the bounds of academic honesty, you can (and should!) collaborate with others. I only ask that you put the name(s) or any classmates you work with at the top of your homework assignments so as to give credit where credit is due.
 
 ### Office hours and appointments
 
-The best place to come for help is my office hours! I can help with anything related to the course. You can stop by at any point during my MWF office hours, and you can reserve time on [my calendar](https://calendar.app.google/1mCMAVFgsKNhXsaV6) for a one-on-one appointment during my Tuesday office hours if you'd like to discuss anything more privately. 
+The best place to come for help is my office hours! I can help with anything related to the course. You can stop by at any point during my MWF office hours, and you can reserve time on [my calendar](https://calendar.app.google/shtNBaYRVC6fKYgU6) for a one-on-one appointment during my Tuesday office hours if you'd like to discuss anything more privately. 
 
 ### Stats Lab
 
-Students needing help with their Statistics coursework and R/Rstudio questions can get help from Stats Lab Assistants in the Stats Lab in CMC 304.
+Since this is only the second time 270 has been offered at Carleton, it is unlikely, though not impossible, that tutors in the Stats Lab would be able to help with the more advanced material here. But, they may be able to help you debug code or better understand the more foundational models like linear or logistic regression.
+
+### YouTube
+
+Hastie and Tibshirani host a [YouTube series](https://www.youtube.com/watch?v=LvySJGj-88U&list=PLoROMvodv4rOzrYsAxzQyHb8n_RWNuS1e) that walks watchers through the book that we are using for this course. I will occasionally assign prep work that involves you watching some of these videos, but if you have trouble with some topic this term, it may help to watch/rewatch the video associated with that topic.
+
+I also think [StatQuest with Josh Starmer](https://www.youtube.com/@statquest) is great. He has hundreds of statistics videos and a great Machine Learning series.
+
+### AI
+
+For the vast majority of tasks, this should not be the first place you turn for help, and often should not be where you look for help at all. It's a decent resource for code debugging, and I do not mind you using it for this. But you should never copy and paste homework questions into the chat field or its output into your assignments. You also should not use AI to read or summarize your research articles, make your slides, or for any part of your final project except code debugging. In effect, any work you submit should be your own intellectual work, perhaps informed by discussions with your classmates, tutors, or me. If you have any questions about what is and is not allowed here, please ask me.
 
